@@ -1,5 +1,7 @@
-{# The site's pages, as the theme renders them, plus the page view counter (GoatCounter, no cookies). #}
+{# The shared Anne theme and the page view counter (GoatCounter, no cookies). #}
 {% extends "base.html" %}
 {% block extrahead %}
+  <link rel="stylesheet" href="/assets/brand.css">
+  <link rel="stylesheet" href="/assets/collections.css">
   <script data-goatcounter="https://anne-automates.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 {% endblock %}

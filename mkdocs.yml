@@ -15,8 +15,9 @@ theme:
   name: material
   custom_dir: overrides
   language: en
-  logo: docs/images/anne-logo.png
-  favicon: docs/images/anne-favicon.png
+  logo: docs/images/anne-mark.svg
+  favicon: docs/images/anne-mark.svg
+  font: false
   icon:
     repo: fontawesome/brands/github
   features:
@@ -27,17 +28,10 @@ theme:
     - search.highlight
     - content.code.copy
     - toc.follow
-  palette:
-    - media: "(prefers-color-scheme: light)"
-      scheme: default
-      primary: indigo
-      accent: teal
-      toggle: {icon: material/weather-night, name: Dark mode}
-    - media: "(prefers-color-scheme: dark)"
-      scheme: slate
-      primary: indigo
-      accent: teal
-      toggle: {icon: material/weather-sunny, name: Light mode}
+  palette:   # light only, like the home page and BookToFlow
+    scheme: default
+    primary: white
+    accent: teal
 
 plugins:
   - search

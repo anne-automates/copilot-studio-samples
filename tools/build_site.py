@@ -107,6 +107,7 @@ def write_config(cards):
         {"How it is organised": "START-HERE.md"},
         {"Copilot Studio basics": [{"The pac CLI": "docs/pac-cli.md"}]},
         {"PAD samples": "https://anne-automates.github.io/pad-samples/"},
+        {"Anne's automation lab": "https://anne-automates.github.io/"},
         {"Contribute": "CONTRIBUTING.md"},
     ]
     config = ROOT / ".site.yml"
